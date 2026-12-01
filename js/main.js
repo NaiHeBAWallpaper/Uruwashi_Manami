@@ -48,7 +48,7 @@ function updateIdleAnimation(state, skeleton, delta) {
 
 	if (spineData.idleVariationWait === undefined) {
 		if (!skeleton.data.findAnimation('Idle_01_R')) return;
-		spineData.idleVariationWait = randomDelay();
+		spineData.idleVariationWait = 45 + Math.random() * 5;
 	} else {
 		spineData.idleVariationWait -= delta;
 	}
@@ -115,7 +115,7 @@ const subtitleLocales = {
 let isVoicelinePlaying = false;
 
 const CHARACTER = 'CH0339';
-let modelResolution = '8k';
+let modelResolution = '2k';
 
 // Japanese memorial lobby transcription: Kivo Wiki, via StuArchive (https://raw.githubusercontent.com/QuetzalSidera/StuArchive/main/data/students/555.json).
 // English and Simplified Chinese are translations of the Japanese transcription.

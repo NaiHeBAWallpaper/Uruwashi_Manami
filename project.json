@@ -92,7 +92,7 @@
 				"order": 106,
 				"text": "ui_kei_mouseactions",
 				"type": "bool",
-				"value": true
+				"value": false
 			},
 			"voicelines": {
 				"condition": "mouseactions.value == true",
